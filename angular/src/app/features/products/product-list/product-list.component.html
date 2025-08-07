@@ -1,0 +1,19 @@
+<div>
+  <h2>Products</h2>
+  <ul>
+    <li *ngFor="let product of products">
+      {{ product.nameEn }} - {{ product.categoryNameEn }}
+      <button (click)="deleteProduct(product.id)">Delete</button>
+    </li>
+  </ul>
+</div>
+
+<div>
+  <h3>Categories</h3>
+  <ul>
+    <li *ngFor="let cat of categories">
+      {{ cat.nameEn }}
+    </li>
+  </ul>
+  <button (click)="goto()">create</button>
+</div>

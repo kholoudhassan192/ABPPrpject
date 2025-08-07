@@ -1,0 +1,10 @@
+<form (ngSubmit)="createProduct()">
+  <input [(ngModel)]="newProduct.nameEn" name="nameEn" placeholder="Name English" />
+  <input [(ngModel)]="newProduct.nameAr" name="nameAr" placeholder="Name Arabic" />
+  <input [(ngModel)]="newProduct.descriptionEn" name="descriptionEn" placeholder="descriptionEn" />
+  <input [(ngModel)]="newProduct.descriptionAr" name="descriptionEn" placeholder="descriptionEn" />
+  <select [(ngModel)]="newProduct.categoryId" name="categoryId">
+    <option *ngFor="let cat of categories" [value]="cat.id">{{ cat.nameEn }}</option>
+  </select>
+  <button type="submit">Create</button>
+</form>
